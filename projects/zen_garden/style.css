@@ -26,6 +26,7 @@ body {
   font-family: "SF Text Pro", "Helvetica Neue", Helvetica, "Roboto", Arial, sans-serif;
   color: #454444;
 }
+
 #skip-link {
   background-color: #f0f0f0;
   position: fixed;
@@ -265,4 +266,59 @@ main {
 }
 main h2 {
   font-size: 2rem;
+}
+
+#utility-nav    { grid-area: menu; }
+#logo   { grid-area: main; }
+#main-nav { grid-area: foot; }
+
+@media (max-width: 600px) {
+    header {
+        grid:
+            "menu" 1fr
+            "img" 1fr
+            "menu2" 1fr
+            / 1fr;
+        padding-top: 1vh;
+        padding-left: 0.5vw;
+        padding-right: 0.5vw;
+    }
+    header ul a{
+      background-color:rgba(0, 0, 0, 0.0);
+      text-align: center;
+    }
+
+    #site-footer {
+        display: flex;
+        flex-direction: column;
+        
+    }
+    #footer-nav {
+      flex-wrap: wrap;
+    }
+    #logo img{
+      width: 100vw;
+    }
+    #hero img {
+      width: 100vw;
+      height: 25vh;
+      padding: 0;
+    }
+    #hero {
+      padding: 0;
+    }
+    #quick-links-list {
+      margin: 0.5vw;
+      padding: 0.5vw;
+    }
+    #quick-links a img{
+      width: 20vw;
+      padding: 1vw;
+    }
+    .quick-link-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1vw;
+    }
+
 }
