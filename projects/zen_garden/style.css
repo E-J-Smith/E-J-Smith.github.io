@@ -135,10 +135,7 @@ a:hover {
   padding: 2rem;
   text-align: center;
   width: 100%;
-  grid:
-  a b c
-  d e f
-  1fr 1fr 1fr;
+  
 }
 .card-list {
   display: grid;
@@ -286,8 +283,13 @@ main h2 {
     header ul a{
       background-color:rgba(0, 0, 0, 0.0);
       text-align: center;
+      padding: 0.5vh;
     }
-
+    header ul {
+      list-style-type: none;
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
     #site-footer {
         display: flex;
         flex-direction: column;
@@ -317,8 +319,29 @@ main h2 {
     }
     .quick-link-list {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 1vw;
     }
-
+    #events ul{
+      display:grid;
+      list-style-type: none;
+      grid-template-rows: repeat(4, 1fr);
+      gap: 0.5vw;
+    }
+    .card-list img{
+      height: 10vh;
+      width: 27vw;
+    }
+    .card-list {
+      display:grid;
+        grid:
+        'q w' auto
+        'e r' auto
+        't y' auto
+        / 1fr, 1fr;
+      padding: 1rem;
+    }
+    .card {
+      grid-area: auto;
+    }
 }
