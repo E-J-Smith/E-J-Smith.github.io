@@ -298,6 +298,10 @@ main h2 {
         padding: 0.5vh;
         margin: 0;
     }
+    #district-contact {
+        width: 100vw;
+        margin: 0;
+    }
     #footer-nav ul{
       display: flex;
       gap: 1vh;
