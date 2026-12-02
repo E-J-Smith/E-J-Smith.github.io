@@ -265,49 +265,71 @@ main h2 {
   font-size: 2rem;
 }
 
-#utility-nav    { grid-area: menu; }
-#logo   { grid-area: main; }
-#main-nav { grid-area: foot; }
+
 
 @media (max-width: 600px) {
     header {
-        grid:
-            "menu" 1fr
-            "img" 1fr
-            "menu2" 1fr
-            / 1fr;
-        padding-top: 1vh;
+        padding-top: 2vh;
         padding-left: 0.5vw;
         padding-right: 0.5vw;
+        margin: 0;
+      color: white;
+      background-color: #585656;
+    }
+    header #logo {
+      margin: 0;
+      padding-top: 8.5vh;
     }
     header ul a{
       background-color:rgba(0, 0, 0, 0.0);
       text-align: center;
       padding: 0.5vh;
+      color: white;
     }
     header ul {
       list-style-type: none;
       display:grid;
       grid-template-columns: repeat(3, 1fr);
+      
     }
     #site-footer {
         display: flex;
         flex-direction: column;
-        
+        padding: 0.5vh;
+        margin: 0;
     }
-    #footer-nav {
-      flex-wrap: wrap;
+    #footer-nav ul{
+      display: flex;
+      gap: 1vh;
+      flex-direction: column;
+      width: 100vw;
     }
     #logo img{
       width: 100vw;
+      padding: 0;
+      margin: 0;
     }
     #hero img {
       width: 100vw;
-      height: 25vh;
+      height: 30vh;
       padding: 0;
     }
     #hero {
+      width: 100vw;
       padding: 0;
+    }
+    .card-list img{
+      height: 20vh;
+      max-width: 70vw;
+    }
+    .card-list {
+      display:flex;
+      padding: 0.5vw;
+      flex-direction: column;
+      flex-wrap: wrap;
+    }
+    .card {
+      grid-area: auto;
     }
     #quick-links-list {
       margin: 0.5vw;
@@ -325,23 +347,6 @@ main h2 {
     #events ul{
       display:grid;
       list-style-type: none;
-      grid-template-rows: repeat(4, 1fr);
       gap: 0.5vw;
-    }
-    .card-list img{
-      height: 10vh;
-      width: 27vw;
-    }
-    .card-list {
-      display:grid;
-        grid:
-        'q w' auto
-        'e r' auto
-        't y' auto
-        / 1fr, 1fr;
-      padding: 1rem;
-    }
-    .card {
-      grid-area: auto;
     }
 }
