@@ -299,16 +299,17 @@ main h2 {
         flex-direction: column;
         padding: 0.5vh;
         margin: 0;
+        width: 100vw;
     }
     #district-contact {
-        width: 100vw;
+        width: 50vw;
         margin: 0;
     }
     #footer-nav ul{
       display: flex;
-      gap: 1vh;
       flex-direction: column;
-      width: 100vw;
+      width: 70vw;
+      align-items: center;
     }
     #logo img{
       width: 100vw;
